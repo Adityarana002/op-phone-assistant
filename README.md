@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/op-latest-dark.png" alt="OP — Latest UI (Talk screen with Claude / Antigravity toggle, live particle body, and OP / Work / Board / Agents navigation)" width="360">
+  <img src="assets/op-cover.png" alt="OP — Give your laptop work from your phone (latest UI with Agents tab, job queue, and approval cards)" width="100%">
 </p>
 
 <p align="center">
