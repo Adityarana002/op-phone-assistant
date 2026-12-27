@@ -1,8 +1,41 @@
+<p align="center">
+  <img src="assets/op-icon-preview.png" alt="OP App Icon Preview (adaptive, light, dark, and monochrome)" width="360">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Adityarana002/op-phone-assistant/actions/workflows/ci.yml"><img src="https://github.com/Adityarana002/op-phone-assistant/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/license-MIT-4ade9a" alt="MIT License">
+  <img src="https://img.shields.io/badge/server-zero%20npm%20deps-6ea8ff" alt="Zero npm dependencies">
+  <img src="https://img.shields.io/badge/android-no%20Gradle%20(~55%20KB)-c0a6ff" alt="No Gradle Android shell">
+  <img src="https://img.shields.io/badge/network-Tailscale%20%2B%20127.0.0.1-ffd166" alt="Tailscale + localhost">
+</p>
+
 # OP — Local-First Voice & Agent Phone Assistant
 
 **OP** is a private, local-first personal AI assistant that turns an Android phone into a voice-first command console for a Windows laptop running **Claude** and **Antigravity**.
 
 Built with **zero npm dependencies** on the server, **no Gradle** for the Android shell, and a **Canvas particle UI** served live from the laptop over a private **Tailscale** network.
+
+---
+
+## How a Request Works (In 15 Seconds)
+
+1. You **speak or type** on your Android phone.
+2. The request travels over your private **Tailscale** mesh network to your laptop (`127.0.0.1:8710`).
+3. If the office is closed, **`door.js`** (the doorman) wakes it up automatically.
+4. **`server.js`** picks the cheapest, fastest lane:
+   - **Instant commands** (`instant.js`) — handled locally with **0 AI calls** (e.g., *"stop"*, *"read my to-dos"*).
+   - **Small talk** (`light.js`) — routed to a lightweight lane with strict hallucination guards.
+   - **Real work** (`router.js`) — sized (`small` / `normal` / `hard` / `toughest`) and run by **Claude**, with automatic failover to **Antigravity** (`agy.js`) if Claude hits its limit.
+5. Anything risky (commands, file edits, desktop clicks) **waits for your tap** on an approval card on your phone.
+
+### Living Mood States
+
+<p align="center">
+  <img src="assets/op-moods.svg" alt="OP visual mood states" width="100%">
+</p>
+
+OP shifts its particle cloud (`app/body.js`) and accent color (`--mood` in `app/style.css`) to match what it is doing — so you can tell its state at a glance without reading logs.
 
 ---
 
@@ -217,6 +250,18 @@ java -cp android/tmp app.op.phone.PlanTest
 - **Forced approval hook for Antigravity:** Runs inside an isolated empty folder (`data/antigravity`) with a `PreToolUse` hook that forces every tool call to ask OP first.
 - **Gated desktop automation:** Only Claude jobs can invoke `laptop`; non-approved apps are blacked out in screenshots, password/payment inputs are refused, and physical mouse/keyboard input immediately aborts control.
 - **No secrets in repo:** `private/`, `data/`, `android/sdk/`, `android/out/`, and signing keys are excluded via `.gitignore`.
+
+---
+
+## Troubleshooting (Common First-Time Issues)
+
+| Problem | Fix |
+| :--- | :--- |
+| Phone says it can't reach your laptop | Make sure **Tailscale** is turned on for both devices, and OP is running (`node server/start.js status`). |
+| `Pairing code` expired or rejected | Pairing codes last **10 minutes** and work once. Run `Pair a phone.cmd` again for a fresh code. |
+| `node android/build.js` can't find `javac` | Install JDK 11+ and set `JAVA_HOME`, or install it under `C:\Program Files\Java\jdk*`. |
+| No neural voice output | `voice.py` is optional. Install `pip install edge-tts`, or let OP fall back to your phone's built-in TTS. |
+| App says "OP isn't running" | Double-click `Start OP.cmd` (or run `node server/start.js start`). Check the end of `data\server.log` for errors. |
 
 ---
 

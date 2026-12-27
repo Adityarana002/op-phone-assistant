@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 150" width="980" height="150" role="img" aria-label="OP visual mood states: Ready, Listen, Plan, Work, Ask, Talk or Done, Off">
+  <rect width="980" height="150" rx="18" fill="#0d1016" stroke="rgba(255,255,255,0.08)"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" text-anchor="middle">
+    <!-- Ready -->
+    <g transform="translate(76, 66)">
+      <circle r="30" fill="#d8e2f3" opacity="0.12"/><circle r="20" fill="#d8e2f3"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#d8e2f3">Ready</text>
+    </g>
+    <!-- Listen -->
+    <g transform="translate(214, 66)">
+      <circle r="30" fill="#ff8a5b" opacity="0.14"/><circle r="20" fill="#ff8a5b"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#ff8a5b">Listen</text>
+    </g>
+    <!-- Plan -->
+    <g transform="translate(352, 66)">
+      <circle r="30" fill="#c0a6ff" opacity="0.14"/><circle r="20" fill="#c0a6ff"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#c0a6ff">Plan</text>
+    </g>
+    <!-- Work -->
+    <g transform="translate(490, 66)">
+      <circle r="30" fill="#6ea8ff" opacity="0.14"/><circle r="20" fill="#6ea8ff"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#6ea8ff">Work</text>
+    </g>
+    <!-- Ask -->
+    <g transform="translate(628, 66)">
+      <circle r="30" fill="#ffd166" opacity="0.14"/><circle r="20" fill="#ffd166"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#ffd166">Ask</text>
+    </g>
+    <!-- Talk / Done -->
+    <g transform="translate(766, 66)">
+      <circle r="30" fill="#4ade9a" opacity="0.14"/><circle r="20" fill="#4ade9a"/>
+      <rect x="-7" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/><rect x="2.5" y="-5" width="4.5" height="9" rx="2.25" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#4ade9a">Talk / Done</text>
+    </g>
+    <!-- Off -->
+    <g transform="translate(904, 66)">
+      <circle r="30" fill="#a6b0c3" opacity="0.1"/><circle r="20" fill="#6e7a90"/>
+      <rect x="-7" y="-1" width="5" height="2.4" rx="1.2" fill="#0d1016"/><rect x="2" y="-1" width="5" height="2.4" rx="1.2" fill="#0d1016"/>
+      <text y="50" font-size="12" font-weight="600" fill="#a6b0c3">Off</text>
+    </g>
+  </g>
+</svg>
