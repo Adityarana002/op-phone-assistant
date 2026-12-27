@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/op-icon-preview.png" alt="OP App Icon Preview (adaptive, light, dark, and monochrome)" width="360">
+  <img src="assets/op-1-cover.png" alt="OP — Give your laptop work from your phone" width="100%">
 </p>
 
 <p align="center">
@@ -20,6 +20,10 @@ Built with **zero npm dependencies** on the server, **no Gradle** for the Androi
 
 ## How a Request Works (In 15 Seconds)
 
+<p align="center">
+  <img src="assets/op-3-how-it-works.png" alt="How OP fits together" width="100%">
+</p>
+
 1. You **speak or type** on your Android phone.
 2. The request travels over your private **Tailscale** mesh network to your laptop (`127.0.0.1:8710`).
 3. If the office is closed, **`door.js`** (the doorman) wakes it up automatically.
@@ -28,6 +32,12 @@ Built with **zero npm dependencies** on the server, **no Gradle** for the Androi
    - **Small talk** (`light.js`) — routed to a lightweight lane with strict hallucination guards.
    - **Real work** (`router.js`) — sized (`small` / `normal` / `hard` / `toughest`) and run by **Claude**, with automatic failover to **Antigravity** (`agy.js`) if Claude hits its limit.
 5. Anything risky (commands, file edits, desktop clicks) **waits for your tap** on an approval card on your phone.
+
+### It Stops and Asks (Dark & Light Mode)
+
+<p align="center">
+  <img src="assets/op-2-approval.png" alt="OP approval flow in light mode" width="100%">
+</p>
 
 ### Living Mood States
 
