@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/op-1-cover.png" alt="OP — Give your laptop work from your phone" width="100%">
+  <img src="assets/op-latest-dark.png" alt="OP — Latest UI (Talk screen with Claude / Antigravity toggle, live particle body, and OP / Work / Board / Agents navigation)" width="360">
 </p>
 
 <p align="center">
@@ -33,11 +33,9 @@ Built with **zero npm dependencies** on the server, **no Gradle** for the Androi
    - **Real work** (`router.js`) — sized (`small` / `normal` / `hard` / `toughest`) and run by **Claude**, with automatic failover to **Antigravity** (`agy.js`) if Claude hits its limit.
 5. Anything risky (commands, file edits, desktop clicks) **waits for your tap** on an approval card on your phone.
 
-### It Stops and Asks (Dark & Light Mode)
+### Safety & Approvals
 
-<p align="center">
-  <img src="assets/op-2-approval.png" alt="OP approval flow in light mode" width="100%">
-</p>
+Every action that changes files, runs commands, or touches your laptop waits for explicit approval on your phone — with one-tap **Stop** always in reach and your `private/` keys folder permanently blocked from AI file tools.
 
 ### Living Mood States
 
