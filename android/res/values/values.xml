@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="address"></string>
+  <color name="body">#f1f4f9</color><color name="ink">#131b28</color><color name="accent">#1d57c4</color><bool name="light">true</bool>
+  <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+    <item name="android:windowActionBar">false</item><item name="android:windowNoTitle">true</item>
+    <item name="android:windowBackground">@color/body</item><item name="android:colorAccent">#1d57c4</item>
+    <item name="android:windowLightStatusBar">@bool/light</item><item name="android:windowLightNavigationBar">@bool/light</item>
+  </style>
+</resources>

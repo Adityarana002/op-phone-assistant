@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Check UI JavaScript syntax
+        run: |
+          node --check app/app.js
+          node --check app/body.js
+
+      - name: Run server unit tests
+        run: |
+          node server/router.test.js
+          node server/light.test.js
+
+      - name: Run Android reminder scheduling tests
+        run: |
+          mkdir -p android/tmp
+          javac -d android/tmp android/src/app/op/phone/Plan.java android/test/PlanTest.java
+          java -cp android/tmp app.op.phone.PlanTest

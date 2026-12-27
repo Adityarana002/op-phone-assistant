@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plain http is allowed only inside the private Tailscale network (which encrypts it) and over a USB cable. -->
+<network-security-config>
+  <base-config cleartextTrafficPermitted="false"/>
+  <domain-config cleartextTrafficPermitted="true"><domain includeSubdomains="true">ts.net</domain><domain includeSubdomains="false">127.0.0.1</domain></domain-config>
+</network-security-config>

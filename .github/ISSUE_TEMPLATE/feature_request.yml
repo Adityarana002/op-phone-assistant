@@ -1,0 +1,22 @@
+name: Feature Request
+description: Propose a new feature or improvement for OP
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or idea
+      description: What do you want to improve or add?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: How could this work within OP's local-first, low-dependency design?
+  - type: checkbox
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I'm interested in opening a PR for this

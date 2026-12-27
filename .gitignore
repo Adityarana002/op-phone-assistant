@@ -1,0 +1,27 @@
+# Local runtime state & secrets (never commit)
+private/
+data/
+backup-*/
+reports/
+research_notes/
+freelancer/
+upwork/
+*.log
+*.tmp
+
+# Android build artifacts & downloaded SDK
+android/sdk/
+android/out/
+android/tmp/
+*.apk
+*.p12
+*.jks
+*.keystore
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
